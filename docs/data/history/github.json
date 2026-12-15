@@ -1,11 +1,5 @@
 [
   {
-    "timestamp": "2026-09-02T08:49:42.985Z",
-    "status": "up",
-    "httpCode": 200,
-    "responseTimeMs": 292
-  },
-  {
     "timestamp": "2026-09-02T12:59:30.898Z",
     "status": "up",
     "httpCode": 200,
@@ -2998,5 +2992,11 @@
     "status": "up",
     "httpCode": 200,
     "responseTimeMs": 313
+  },
+  {
+    "timestamp": "2026-12-15T22:12:02.824Z",
+    "status": "up",
+    "httpCode": 200,
+    "responseTimeMs": 88
   }
 ]
