@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-18T22:22:41.249Z",
+  "generatedAt": "2026-12-19T01:26:59.821Z",
   "sites": [
     {
       "name": "Example",
       "url": "https://example.com",
       "slug": "example",
-      "timestamp": "2026-12-18T22:22:41.379Z",
+      "timestamp": "2026-12-19T01:26:59.898Z",
       "status": "up",
       "httpCode": 200,
-      "responseTimeMs": 129
+      "responseTimeMs": 76
     },
     {
       "name": "GitHub",
       "url": "https://github.com",
       "slug": "github",
-      "timestamp": "2026-12-18T22:22:41.432Z",
+      "timestamp": "2026-12-19T01:26:59.923Z",
       "status": "up",
       "httpCode": 200,
-      "responseTimeMs": 51
+      "responseTimeMs": 24
     }
   ]
 }
